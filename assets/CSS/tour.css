@@ -1,0 +1,167 @@
+*{
+     font-family: "Lato", sans-serif;
+}
+body.bgpage{
+    background-repeat: no-repeat!important;
+    background-size: cover!important;
+ }    
+   .bgcolor {
+    background-color: #f8f9fa!important;
+}
+ .lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+ 
+
+
+ .headinginfo{
+    font-size: 15px;
+ }
+  .swisscontainer{
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .bgcolorswiss {
+         
+         /*background-color: rgba(213, 225, 242, 0.596);*/
+            background-color: #dcebf4f9;
+              padding: 30px;  
+            color: rgb(4, 15, 112);
+        }
+        .bghistory{
+        background-color:#1a1f71;
+        padding: 10px;
+        border: 1px solid #18486c00;
+        border-radius: 3px;
+        color: rgb(255, 255, 255);
+         }
+         .spacepadding{
+            padding-left: 5px;
+            padding-top: 10px;
+         }
+         .fnttitle{
+            font-size: 40px;
+         }
+         .navtitle{
+            padding-top: 5px;
+         }
+         .vspace{
+            height: 20px;
+         }
+
+         .chilloncastle {
+    float: right;
+    width: 100%;
+}
+ .castleimg {
+    width: 50%;
+    float: left;
+}
+.destinationimg {
+    width: 300px;    
+    margin-left: 30px;
+         border-radius: 20px;
+         box-shadow: 11px 9px 14px -1px rgba(0,0,0,0.66);
+-webkit-box-shadow:11px 9px 14px -1px rgb(185 182 182 / 66%);
+-moz-box-shadow: 11px 9px 14px -1px rgba(0,0,0,0.66);
+
+}
+.destination {
+    display: flex;
+    justify-content: center;
+  
+    }
+ 
+.txtzurinch {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+ 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 130px;
+  background-color: #f1f1f1;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a.active {
+  background-color: #1a1f71;
+  color: white;
+}
+
+li a:hover
+{
+   background-color: #f1f1f1;
+   color:#1a1f71;
+   border:1px solid #1a1f71;
+}
